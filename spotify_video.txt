@@ -1,0 +1,6 @@
+# Trying to block Spotify video podcasts. Wtf
+# Kids are so greedy
+# as of 2025-12-06
+# I'm angry!
+video-ak.cdn.spotify.com.splitter-eip.akadns.net
+video-fa.scdn.co
