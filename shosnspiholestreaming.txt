@@ -1,0 +1,126 @@
+# Netflix Blocklist for Pi-hole
+# ============================
+# This list blocks the main domains used by Netflix for streaming, apps, and the website.
+# Add this list to your Pi-hole Adlists section to block Netflix on all devices.
+#
+# Maintained by: [Greg]
+# Last updated: 2025-06-05
+#
+# -- Main Netflix domains --
+netflix.com
+www.netflix.com
+netflix.net
+www.netflix.net
+
+# -- Netflix streaming and API domains --
+nflximg.com
+www.nflximg.com
+nflximg.net
+www.nflximg.net
+nflxso.net
+www.nflxso.net
+nflxvideo.net
+www.nflxvideo.net
+nflxext.com
+www.nflxext.com
+nflxsearch.net
+www.nflxsearch.net
+nflxmulti.net
+www.nflxmulti.net
+nflxpl.com
+www.nflxpl.com
+uiboot.netflix.com
+
+# -- Netflix CDN and service endpoints --
+api-global.netflix.com
+api-www.netflix.com
+ios.prod.ftl.netflix.com
+android.prod.ftl.netflix.com
+help.netflix.com
+movies.netflix.com
+secure.netflix.com
+signup.netflix.com
+assets.nflxext.com
+cds-api.netflix.com
+nrdp.prod.cloud.netflix.com
+nrdp-ipv6.prod.ftl.netflix.com
+cdn-0.nflximg.com
+occ-0-3329-299.1.nflxso.net
+
+# -- Netflix telemetry and tracking --
+ichnaea.netflix.com
+logging.netflix.com
+metrics.netflix.com
+
+# Disney
+disneyplus.com
+disney-plus.net
+disneystreaming.com
+bamgrid.com
+dssott.com
+search-api-disney.bamgrid.com
+dssedge.com
+
+# https://raw.githubusercontent.com/tonnic/piholestreaminglist/refs/heads/main/hosts
+real-debrid.com
+api.real-debrid.com
+alldebrid.com
+www.alldebrid.com
+premiumize.me
+api.premiumize.me
+linksnappy.com
+www.linksnappy.com
+debrid-link.fr
+www.debrid-link.fr
+rapidleech.com
+www.rapidleech.com
+resolveurl.net
+api.resolveurl.net
+thecrew.xyz
+streamhub.com
+trakt.tv
+api.trakt.tv
+themoviedb.org
+api.themoviedb.org
+thetvdb.com
+api.thetvdb.com
+fanart.tv
+webservice.fanart.tv
+opensubtitles.org
+api.opensubtitles.org
+tvmaze.com
+api.tvmaze.com
+netflix.com
+www.netflix.com
+nflxvideo.net
+nflxso.net
+nflximg.net
+nflxext.com
+disneyplus.com
+www.disneyplus.com
+bamgrid.com
+disney.demdex.net
+youtube.com
+www.youtube.com
+ytimg.com
+googlevideo.com
+kodi.tv
+mirrors.kodi.tv
+primevideo.com
+www.primevideo.com
+amazonvideo.com
+fls-na.amazon.com
+fls-eu.amazon.com
+hulu.com
+www.hulu.com
+tv.apple.com
+plex.tv
+app.plex.tv
+crunchyroll.com
+www.crunchyroll.com
+paramountplus.com
+www.paramountplus.com
+peacocktv.com
+www.peacocktv.com
+discoveryplus.com
+www.discoveryplus.com
